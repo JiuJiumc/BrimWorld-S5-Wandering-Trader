@@ -42,7 +42,7 @@ public class Trade {
         this.maxUses = maxUses;
         this.weight = weight;
         this.enabled = enabled;
-        this.enchantments = enchantments != null ? new HashMap<>(enchantments) : Collections.emptyMap();
+        this.enchantments = enchantments != null ? Map.copyOf(enchantments) : Map.of();
     }
 
     public String getId() {

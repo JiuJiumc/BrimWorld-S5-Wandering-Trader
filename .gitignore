@@ -27,3 +27,6 @@ dependency-reduced-pom.xml
 
 # Logs
 *.log
+
+# 随源码交付的必要编译输入
+!dependencies/*.jar
